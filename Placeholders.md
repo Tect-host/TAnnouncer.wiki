@@ -1,0 +1,1 @@
+%player% | The name of the user
