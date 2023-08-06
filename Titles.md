@@ -1,0 +1,1 @@
+To add new titles, just copy a title that currently exists, the name must contain "titulo" at the beginning, then add a number or letter that is not repeated with another title and you are done
